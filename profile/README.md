@@ -13,3 +13,5 @@ Open-source tooling for AI-assisted engineering, systems, and the occasional wei
 - **[`voicesolate`](https://github.com/axiomantic/voicesolate)** - automated character dialogue extraction and neural studio audio isolation pipeline.
 
 Themes: AI developer tooling, MCP, systems, and audio.
+
+Support our open-source work on [Ko-fi](https://ko-fi.com/axiomantic).
